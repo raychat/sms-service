@@ -26,6 +26,15 @@
 			"logo": "/logos/melipayamak.jpg",
 			"country": "IR",
 			"AuthType": 2
+		},
+		"farazsms": {
+			"name": "farazsms",
+			"localName": "فراز اس ام اس",
+			"developer": "@raychat",
+			"website": "https://farazsms.com",
+			"logo": "/logos/farazsms.png",
+			"country": "IR",
+			"AuthType": 1
 		}
 	}
 }
